@@ -10,9 +10,7 @@ An AI-powered college inquiry chatbot that provides quick and accurate responses
 ### Key Features
 
 - **NLP-powered**: Uses TensorFlow and NLTK for intent classification
-- **85%+ Accuracy**: Trained on 1,000+ Q&A pairs
-- **<1 Second Response**: Fast inference for real-time chat
-- **200+ Concurrent Users**: Scalable for high traffic
+- **Small, focused dataset**: 8 intents with 42 example phrases
 - **DeepSeek-style UI**: Modern dark theme with sidebar
 - **Cloud Deployable**: Works on Render, Streamlit Cloud, or any cloud platform
 
@@ -117,11 +115,8 @@ Open your browser and go to: http://localhost:5000
 
 Training Results
 Metric	Value
-Training Accuracy	85%+
-Q&A Pairs	1,000+
-Intents	10+
-Vocabulary Size	82+ words
-Response Time	<1 second
+Example phrases	42
+Intents	8
  Testing
 bash
 # Run unit tests
